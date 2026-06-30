@@ -7,6 +7,23 @@ A crawling QA agent. Give it **one website URL** and it crawls the site
 It does **not** perform security testing and never touches authenticated, admin,
 or login areas.
 
+## Demo
+
+A live crawl, end to end:
+
+![Live crawl demo](marketing/demo_crawl.gif)
+
+The generated self-contained HTML report:
+
+![HTML report](marketing/slide2_report.png)
+
+Catching a responsive bug at mobile width (375px):
+
+![Responsive bug detection](marketing/slide3_bug.png)
+
+> All demo assets are generated from the bundled, intentionally-buggy test
+> fixture in [`tests/fixtures/`](tests/fixtures).
+
 ## What it checks
 
 For every page visited:
