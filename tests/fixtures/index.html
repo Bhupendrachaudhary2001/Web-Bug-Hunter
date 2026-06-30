@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <!-- intentionally no <title>, no meta description, no lang on <html> -->
+  <link rel="stylesheet" href="/missing-styles.css">
+  <script src="/missing-script.js"></script>
+  <style>
+    body { font-family: sans-serif; margin: 0; }
+    .wide { width: 2000px; background: #eef; padding: 10px; }
+    .tiny-btn { width: 20px; height: 18px; font-size: 8px; }
+    .clip { width: 80px; overflow: hidden; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <!-- No H1; jumps straight to H3 (skipped levels) -->
+  <h3>Welcome (this should be an H1)</h3>
+
+  <img src="/does-not-exist.png">
+  <img src="">
+  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="ok pixel">
+
+  <input type="search" name="q" placeholder="Search (no label)">
+  <p>Some links:</p>
+  <ul>
+    <li><a href="/page2.html">Page 2 (valid)</a></li>
+    <li><a href="/this-page-404">Broken internal link</a></li>
+    <li><a href="https://example.com/">External valid</a></li>
+  </ul>
+
+  <div class="wide">This wide block forces horizontal scroll on small screens.</div>
+  <div class="clip">This text is clipped because the container is too narrow.</div>
+  <button class="tiny-btn">x</button>
+  <button type="button" onclick="console.error('Boom: click handler error for testing')">Toggle</button>
+
+  <h2>Contact form (weak validation)</h2>
+  <form action="/submit" method="post">
+    <label>Name <input type="text" name="name"></label><br>
+    <!-- email as plain text: no format validation -->
+    <label>Email <input type="text" name="email" placeholder="your email"></label><br>
+    <!-- phone as plain text: accepts letters / wrong length -->
+    <label>Phone <input type="text" name="phone"></label><br>
+    <label>Message <textarea name="message"></textarea></label><br>
+    <button type="submit">Send</button>
+  </form>
+</body>
+</html>
