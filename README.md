@@ -136,3 +136,7 @@ HTTP status, load time, and issue count); use `--quiet` to disable.
 - Skips forms containing password fields (treated as auth).
 - No injection, fuzzing, header analysis, or any security testing.
 - Does not submit real form data unless `--submit-forms` is passed.
+
+## License
+
+Released under the [MIT License](LICENSE).
